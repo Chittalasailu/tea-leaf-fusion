@@ -1,0 +1,107 @@
+{
+ "mobilenet_v3_large_seed42": {
+  "model": "MobileNetV3-L",
+  "seed": 42,
+  "train_minutes": 5.270592498779297,
+  "epochs_run": 19,
+  "parameters": 4210999
+ },
+ "mobilenet_v3_large_seed7": {
+  "model": "MobileNetV3-L",
+  "seed": 7,
+  "train_minutes": 4.883252580960591,
+  "epochs_run": 18,
+  "parameters": 4210999
+ },
+ "mobilenet_v3_large_seed123": {
+  "model": "MobileNetV3-L",
+  "seed": 123,
+  "train_minutes": 3.83280356725057,
+  "epochs_run": 14,
+  "parameters": 4210999
+ },
+ "efficientnet_b0_seed42": {
+  "model": "EfficientNet-B0",
+  "seed": 42,
+  "train_minutes": 6.064766049385071,
+  "epochs_run": 16,
+  "parameters": 4016515
+ },
+ "efficientnet_b0_seed7": {
+  "model": "EfficientNet-B0",
+  "seed": 7,
+  "train_minutes": 9.439398821194967,
+  "epochs_run": 25,
+  "parameters": 4016515
+ },
+ "efficientnet_b0_seed123": {
+  "model": "EfficientNet-B0",
+  "seed": 123,
+  "train_minutes": 5.637866385777792,
+  "epochs_run": 15,
+  "parameters": 4016515
+ },
+ "convnext_tiny_seed42": {
+  "model": "ConvNeXt-T",
+  "seed": 42,
+  "train_minutes": 12.497449950377147,
+  "epochs_run": 19,
+  "parameters": 27825511
+ },
+ "convnext_tiny_seed7": {
+  "model": "ConvNeXt-T",
+  "seed": 7,
+  "train_minutes": 15.093172800540923,
+  "epochs_run": 23,
+  "parameters": 27825511
+ },
+ "convnext_tiny_seed123": {
+  "model": "ConvNeXt-T",
+  "seed": 123,
+  "train_minutes": 13.193355365594227,
+  "epochs_run": 20,
+  "parameters": 27825511
+ },
+ "swin_t_seed42": {
+  "model": "Swin-T",
+  "seed": 42,
+  "train_minutes": 11.493990329901377,
+  "epochs_run": 19,
+  "parameters": 27524737
+ },
+ "swin_t_seed7": {
+  "model": "Swin-T",
+  "seed": 7,
+  "train_minutes": 9.024209348360698,
+  "epochs_run": 15,
+  "parameters": 27524737
+ },
+ "swin_t_seed123": {
+  "model": "Swin-T",
+  "seed": 123,
+  "train_minutes": 8.418395253022512,
+  "epochs_run": 14,
+  "parameters": 27524737
+ },
+ "vit_b_16_seed42": {
+  "model": "ViT-B/16",
+  "seed": 42,
+  "train_minutes": 22.10086743036906,
+  "epochs_run": 19,
+  "parameters": 85804039
+ },
+ "vit_b_16_seed7": {
+  "model": "ViT-B/16",
+  "seed": 7,
+  "train_minutes": 20.50882008075714,
+  "epochs_run": 18,
+  "parameters": 85804039
+ },
+ "vit_b_16_seed123": {
+  "model": "ViT-B/16",
+  "seed": 123,
+  "train_minutes": 20.49573929707209,
+  "epochs_run": 18,
+  "parameters": 85804039
+ }
+}
