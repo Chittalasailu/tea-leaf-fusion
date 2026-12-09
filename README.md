@@ -73,7 +73,7 @@ python benchmark.py         # E15: parameters, GFLOPs, CPU latency
 python competitors.py       # train the 5 modern architectures (TEA_COMP_MODELS, TEA_SEEDS to pick)
 python comp_eval.py         # E20: compare them with the original models and the ensemble
 python gradcam.py           # E19: Grad-CAM, share of attention on the leaf
-python -m pytest tests      # E14: 158 tests
+python -m pytest tests      # E14: 176 tests
 streamlit run app.py        # prototype: upload a leaf photo, get advise / refer
 python inference.py leaf.jpg
 ```
@@ -111,7 +111,7 @@ The weights for all 9 models (3 models x 3 seeds), the reverse-direction DenseNe
 | `gradcam.py` | Grad-CAM leaf-attention analysis (E19) |
 | `inference.py` | single-image prediction with the confidence-gated advice rule |
 | `app.py` | Streamlit prototype |
-| `tests/` | pytest suite (unit, data, regression, model, corruption, integration, acceptance) |
+| `tests/` | pytest suite (unit, data, regression, model, corruption, competitors and Grad-CAM, integration, acceptance) |
 
 ## License
 
