@@ -1,5 +1,7 @@
 # Tea leaf disease classification with multi-model fusion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25010948.svg)](https://doi.org/10.5281/zenodo.25010948)
+
 Code, data split and results for the paper *Why Tea Leaf Disease Classifiers Fail on New Images: A Cross-Dataset Reliability Study of CNN Ensembles and Modern Architectures* (Putta Durga, Chittala Sailu, VIT-AP University). The paper is under review.
 
 We train a small CNN, DenseNet121 and VGG16 on teaLeafBD, combine them with accuracy-weighted soft voting, and test every single, pair and triple combination on one fixed split over 3 seeds. Five modern architectures (MobileNetV3-L, EfficientNet-B0, ConvNeXt-T, Swin-T, ViT-B/16) are trained the same way for comparison. All models are then tested without retraining on a second tea dataset, TeaLeafDiseaseBD.
@@ -112,6 +114,10 @@ The weights for all 9 models (3 models x 3 seeds), the reverse-direction DenseNe
 | `inference.py` | single-image prediction with the confidence-gated advice rule |
 | `app.py` | Streamlit prototype |
 | `tests/` | pytest suite (unit, data, regression, model, corruption, competitors and Grad-CAM, integration, acceptance) |
+
+## Citation
+
+The version used in the paper is archived on Zenodo: https://doi.org/10.5281/zenodo.25010948 (all versions: https://doi.org/10.5281/zenodo.25010947). Citation details are in `CITATION.cff`.
 
 ## License
 
