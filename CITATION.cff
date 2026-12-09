@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the saved results, please cite them as below."
+title: "Code and results for: Why Tea Leaf Disease Classifiers Fail on New Images: A Cross-Dataset Reliability Study of CNN Ensembles and Modern Architectures"
+type: software
+authors:
+  - family-names: Durga
+    given-names: Putta
+    affiliation: "VIT-AP University"
+  - family-names: Sailu
+    given-names: Chittala
+    affiliation: "VIT-AP University"
+license: MIT
+repository-code: "https://github.com/Chittalasailu/tea-leaf-fusion"
+keywords:
+  - tea leaf disease
+  - cross-dataset evaluation
+  - ensemble learning
+  - Grad-CAM
+  - calibration
